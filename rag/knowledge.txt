@@ -1,0 +1,9 @@
+Salary prediction depends on experience, skills, and job role.
+
+Machine learning engineers with cloud skills tend to have higher salaries.
+
+Years of experience is the most important factor influencing salary.
+
+Deep learning expertise can significantly increase AI job salaries.
+
+Education level can influence salary but skills and experience matter more.
